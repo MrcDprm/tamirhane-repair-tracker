@@ -17,7 +17,7 @@ public sealed class PublicPagesTests(TamirhaneWebFactory app)
         Assert.Contains("href=\"/account/register\"", html, StringComparison.OrdinalIgnoreCase);
         Assert.Contains("href=\"/privacy\"", html);
         Assert.Contains("href=\"/terms\"", html);
-        Assert.Contains($"<span data-year>{DateTime.UtcNow.Year}</span> Miraç Deprem", html);
+        Assert.Contains($"<span data-year>{DateTime.UtcNow.Year}</span> <a class=\"footer-author\" href=\"https://www.miracdeprem.com\" target=\"_blank\" rel=\"noopener\">Miraç Deprem</a>", html);
     }
 
     [DockerFact]
